@@ -1,92 +1,113 @@
-# 🪄 MagicWords Plugin
+# 🧙‍♂️ MagicWords Plugin
 
-**MagicWords** turns chat into spellcasting. Players speak magic phrases, and the world responds — no commands, no menus, just pure spoken sorcery.
-
-With 34 unique incantations, this plugin brings cinematic magic to Minecraft servers, perfect for roleplay, minigames, or surprise admin events.
-
----
+A magical Minecraft plugin that detects magic words in chat and triggers spectacular effects!
 
 ## ✨ Features
 
-- 🎤 Cast spells by typing magic phrases in chat  
-- ⚡ 34 unique incantations with custom effects  
-- 🧱 Supports particles, potion effects, block changes, weather, entities, and more  
-- 🛠 Easily expand or modify via `config.yml`  
-- 🪶 Lightweight and modular — ideal for immersive servers
+- **30+ Magic Words** with unique effects
+- **Configurable cooldowns** and permissions
+- **Beautiful particle effects** and sounds
+- **Multiple categories** of magic (Movement, Weather, Fun, Combat, Utility)
+- **Permission-based access** control
+- **Easter eggs** and secret magic words!
 
----
+## 🎯 Magic Categories
 
-## 🧪 Spell List
+### 🏃 Movement Magic
+- `fly me to the moon` - Grants temporary flight
+- `teleport home` - Teleports to spawn
+- `speed of wind` - Increases movement speed
+- `vanish into shadows` - Become invisible
 
-### 📍 Movement & Travel
-- `teleport home` — Teleport to spawn  
-- `fly me to the moon` — Temporary flight  
-- `build me a bridge` — Creates a temporary bridge  
-- `bounce mode` — Players bounce on impact  
+### ⚡ Weather & Environment
+- `bring the rain` - Makes it rain
+- `clear the skies` - Clears weather
+- `thunder and lightning` - Summons storms
+- `let there be light` - Sets time to day
+- `embrace the darkness` - Sets time to night
 
-### 💨 Speed & Mobility
-- `speed of wind` — Increases movement speed  
-- `freeze in place` — (if included in config)  
-- `clear the path` — Removes blocks in front of player  
+### 🎉 Fun & Creative Magic
+- `explosion of colors` - Creates fireworks
+- `rainbow bridge` - Creates colorful path
+- `butterfly swarm` - Spawns magical particles
+- `flower power` - Creates flower trails
+- `chicken army` / `pig parade` - Spawns animals
 
-### 🌩️ Weather & Time
-- `thunder and lightning` — Summons a storm  
-- `bring the rain` — Starts rain  
-- `clear the skies` — Clears weather  
-- `embrace the darkness` — Sets time to night  
-- `let there be light` — (if included in config)  
+### 🛡️ Combat & Protection
+- `shield of light` - Damage resistance
+- `strength of giants` - Increases damage
+- `ignite my enemies` - Creates fire blast
+- `freeze in place` - Creates ice blocks
 
-### 🐔 Entity Summons
-- `chicken army` — Spawns friendly chickens  
-- `butterfly swarm` — Particle burst  
-- `summon banana` — Spawns item  
-- `pig parade` — (if included in config)  
-- `grow a tree` — Creates a tree nearby  
-- `flower power` — Flowers bloom around player  
+### 🔧 Utility Magic
+- `heal my wounds` - Restores health
+- `feed my hunger` - Restores hunger
+- `mend my tools` - Repairs items
+- `light my way` - Places torches
+- `build me a bridge` - Creates temporary bridge
 
-### 💎 Utility & Tools
-- `treasure hunter` — Highlights nearby ores  
-- `light my way` — Places torches  
-- `mend my tools` — Repairs held item  
+### 🎭 Special Magic
+- `phoenix rebirth` - Death protection
+- `divine intervention` - Emergency heal + teleport
+- `abracadabra` - Random effect
+- `wingardium leviosa` - Levitates blocks
 
-### 🛡️ Buffs & Protection
-- `shield of light` — Grants resistance  
-- `cleanse my soul` — Removes negative effects  
-- `divine intervention` — Heal + emergency teleport  
-- `heal my wounds` — Restores health  
-- `feed my hunger` — Restores hunger  
+## 🔧 Installation
 
-### 🔥 Attack & Mischief
-- `ignite my enemies` — Creates fire  
-- `explosion of colors` — Fireworks burst  
-- `abracadabra` — Random magical effect  
-- `vanish into shadows` — Grants invisibility  
-- `big boom` — Large explosion  
-- `lightning strike` — Lightning at target  
-- `kaboom` — Another explosive effect  
-- `wither away` — Applies Wither effect  
-- `turn to stone` — Stuns or freezes entity  
+1. Download the plugin JAR file
+2. Place it in your server's `plugins` folder
+3. Restart your server
+4. Configure permissions and magic words in `config.yml`
 
-### 🌀 Other Surprises
-- `hocus pocus` — Random funny effect  
-- `confetti mode` — Particle celebration  
+## 📋 Commands
 
----
+- `/magicwords list` - View available magic words
+- `/magicwords help` - Show help information
+- `/magicwords reload` - Reload configuration (admin)
+- `/magicwords clear` - Clear cooldowns (admin)
 
-## 🧱 Installation
-
-1. Drop the `.jar` into your server’s `/plugins` folder  
-2. Restart the server  
-3. Speak magic in chat!
-
----
-
-## 🔧 Configuration
-
-Customize phrases and effects via `config.yml`. Example:
+## 🔐 Permissions
 
 ```yaml
-ignite my enemies:
-  type: PARTICLE
-  effect: FLAME
-  radius: 3
+magicwords.use          # Basic magic word usage
+magicwords.admin        # Admin commands
+magicwords.bypass       # Bypass cooldowns
+magicwords.movement     # Movement magic
+magicwords.weather      # Weather magic
+magicwords.fun          # Fun magic
+magicwords.utility      # Utility magic
+magicwords.combat       # Combat magic
+magicwords.all          # Access to all magic
+```
+
+## ⚙️ Configuration
+
+The `config.yml` file allows you to:
+- Add custom magic words
+- Set cooldowns per magic word
+- Configure permissions
+- Enable/disable particles and sounds
+- Set global cooldowns
+
+## 🎮 How to Use
+
+Simply type magic words in chat! For example:
+- Type `heal my wounds` to restore your health
+- Say `fly me to the moon` to gain flight
+- Whisper `vanish into shadows` to become invisible
+
+## 🚀 Building from Source
+
+```bash
+mvn clean package
+```
+
+The compiled JAR will be in the `target` directory.
+
+## 📝 License
+
+This project is open source. Feel free to modify and distribute!
+
+---
+
+**Cast wisely, and may your magic always work! ✨**

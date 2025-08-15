@@ -1,0 +1,227 @@
+# MagicWords Configuration
+# Cooldown in seconds between magic word uses per player
+cooldown: 3
+
+# Whether to announce magic word usage to other players
+announce-usage: true
+
+# Whether to show particle effects
+show-particles: true
+
+# Whether to play sounds
+play-sounds: true
+
+# Magic Words Configuration
+# Format: "word": {effect: "EFFECT_NAME", permission: "magicwords.category", cooldown: seconds, cost: items}
+magic-words:
+  # Movement Magic
+  "fly me to the moon":
+    effect: "FLY"
+    permission: "magicwords.movement"
+    cooldown: 30
+    description: "Grants temporary flight"
+    
+  "teleport home":
+    effect: "TELEPORT_HOME"
+    permission: "magicwords.movement"
+    cooldown: 10
+    description: "Teleports to spawn point"
+    
+  "speed of wind":
+    effect: "SPEED_BOOST"
+    permission: "magicwords.movement"
+    cooldown: 60
+    description: "Increases movement speed"
+    
+  "vanish into shadows":
+    effect: "INVISIBILITY"
+    permission: "magicwords.movement"
+    cooldown: 45
+    description: "Become invisible"
+    
+  # Health & Utility Magic
+  "heal my wounds":
+    effect: "HEAL"
+    permission: "magicwords.utility"
+    cooldown: 30
+    description: "Restores health"
+    
+  "feed my hunger":
+    effect: "FEED"
+    permission: "magicwords.utility"
+    cooldown: 60
+    description: "Restores hunger"
+    
+  "mend my tools":
+    effect: "REPAIR"
+    permission: "magicwords.utility"
+    cooldown: 120
+    description: "Repairs held item"
+    
+  "cleanse my soul":
+    effect: "CURE_EFFECTS"
+    permission: "magicwords.utility"
+    cooldown: 45
+    description: "Removes negative effects"
+    
+  # Weather & Environment Magic
+  "bring the rain":
+    effect: "RAIN"
+    permission: "magicwords.weather"
+    cooldown: 300
+    description: "Makes it rain"
+    
+  "clear the skies":
+    effect: "CLEAR_WEATHER"
+    permission: "magicwords.weather"
+    cooldown: 300
+    description: "Clears weather"
+    
+  "thunder and lightning":
+    effect: "STORM"
+    permission: "magicwords.weather"
+    cooldown: 300
+    description: "Summons a storm"
+    
+  "let there be light":
+    effect: "DAY"
+    permission: "magicwords.weather"
+    cooldown: 180
+    description: "Sets time to day"
+    
+  "embrace the darkness":
+    effect: "NIGHT"
+    permission: "magicwords.weather"
+    cooldown: 180
+    description: "Sets time to night"
+    
+  # Fun & Creative Magic
+  "explosion of colors":
+    effect: "FIREWORKS"
+    permission: "magicwords.fun"
+    cooldown: 15
+    description: "Creates colorful fireworks"
+    
+  "rainbow bridge":
+    effect: "RAINBOW_BLOCKS"
+    permission: "magicwords.fun"
+    cooldown: 30
+    description: "Creates a rainbow path"
+    
+  "butterfly swarm":
+    effect: "SPAWN_BUTTERFLIES"
+    permission: "magicwords.fun"
+    cooldown: 60
+    description: "Spawns colorful particles"
+    
+  "flower power":
+    effect: "FLOWER_TRAIL"
+    permission: "magicwords.fun"
+    cooldown: 45
+    description: "Creates flowers where you walk"
+    
+  "chicken army":
+    effect: "SPAWN_CHICKENS"
+    permission: "magicwords.fun"
+    cooldown: 120
+    description: "Spawns friendly chickens"
+    
+  "pig parade":
+    effect: "SPAWN_PIGS"
+    permission: "magicwords.fun"
+    cooldown: 120
+    description: "Spawns a group of pigs"
+    
+  # Combat & Protection Magic
+  "shield of light":
+    effect: "RESISTANCE"
+    permission: "magicwords.combat"
+    cooldown: 180
+    description: "Grants damage resistance"
+    
+  "strength of giants":
+    effect: "STRENGTH"
+    permission: "magicwords.combat"
+    cooldown: 120
+    description: "Increases damage dealt"
+    
+  "ignite my enemies":
+    effect: "FIRE_BLAST"
+    permission: "magicwords.combat"
+    cooldown: 30
+    description: "Creates fire around you"
+    
+  "freeze in place":
+    effect: "ICE_BLAST"
+    permission: "magicwords.combat"
+    cooldown: 45
+    description: "Creates ice blocks"
+    
+  # Utility & Building Magic
+  "light my way":
+    effect: "LIGHT_SOURCE"
+    permission: "magicwords.utility"
+    cooldown: 60
+    description: "Places torches around you"
+    
+  "build me a bridge":
+    effect: "BRIDGE"
+    permission: "magicwords.utility"
+    cooldown: 90
+    description: "Creates a temporary bridge"
+    
+  "clear the path":
+    effect: "CLEAR_PATH"
+    permission: "magicwords.utility"
+    cooldown: 60
+    description: "Removes blocks in front of you"
+    
+  "treasure hunter":
+    effect: "FIND_ORES"
+    permission: "magicwords.utility"
+    cooldown: 300
+    description: "Highlights nearby ores"
+    
+  # Special & Rare Magic
+  "phoenix rebirth":
+    effect: "RESURRECTION"
+    permission: "magicwords.all"
+    cooldown: 600
+    description: "Prevents next death"
+    
+  "master of disguise":
+    effect: "PLAYER_DISGUISE"
+    permission: "magicwords.all"
+    cooldown: 300
+    description: "Changes your appearance"
+    
+  "time flows backward":
+    effect: "RESTORE_INVENTORY"
+    permission: "magicwords.all"
+    cooldown: 1800
+    description: "Restores lost items"
+    
+  "divine intervention":
+    effect: "EMERGENCY_HEAL"
+    permission: "magicwords.all"
+    cooldown: 300
+    description: "Full heal and teleport to safety"
+    
+  # Secret Easter Eggs
+  "abracadabra":
+    effect: "RANDOM_EFFECT"
+    permission: "magicwords.fun"
+    cooldown: 30
+    description: "Random magical effect"
+    
+  "hocus pocus":
+    effect: "SWAP_INVENTORY"
+    permission: "magicwords.fun"
+    cooldown: 60
+    description: "Randomly shuffles inventory"
+    
+  "wingardium leviosa":
+    effect: "LEVITATE_BLOCKS"
+    permission: "magicwords.fun"
+    cooldown: 45
+    description: "Makes nearby blocks float"

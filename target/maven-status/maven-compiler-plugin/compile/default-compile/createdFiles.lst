@@ -1,0 +1,8 @@
+com\magicwords\listeners\ChatListener.class
+com\magicwords\commands\MagicWordsCommand.class
+com\magicwords\effects\EffectManager$1.class
+com\magicwords\MagicWordsPlugin.class
+com\magicwords\effects\EffectManager.class
+com\magicwords\models\MagicWord.class
+com\magicwords\managers\CooldownManager.class
+com\magicwords\managers\ConfigManager.class

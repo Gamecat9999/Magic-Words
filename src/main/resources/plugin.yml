@@ -1,0 +1,41 @@
+name: MagicWords
+version: 1.0.0
+main: com.magicwords.MagicWordsPlugin
+api-version: 1.20
+author: YourName
+description: A magical plugin that responds to magic words in chat!
+
+commands:
+  magicwords:
+    description: MagicWords main command
+    usage: /magicwords <reload|list|help>
+    aliases: [mw, magic]
+
+permissions:
+  magicwords.use:
+    description: Allows use of magic words
+    default: true
+  magicwords.admin:
+    description: Allows admin commands
+    default: op
+  magicwords.bypass:
+    description: Bypasses cooldowns and restrictions
+    default: op
+  magicwords.all:
+    description: Access to all magic words
+    default: op
+  magicwords.movement:
+    description: Access to movement magic words
+    default: true
+  magicwords.weather:
+    description: Access to weather magic words
+    default: true
+  magicwords.fun:
+    description: Access to fun magic words
+    default: true
+  magicwords.utility:
+    description: Access to utility magic words
+    default: true
+  magicwords.combat:
+    description: Access to combat magic words
+    default: true
